@@ -1,0 +1,320 @@
+
+===== PAGE 1 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+A. TUJUAN
+Setelah mengikuti praktikum ini, mahasiswa diharapkan dapat:
+1. Memahami cara membuat dan manipulasi sebuah objek
+2. Memahami cara mewarnai sebuah objek
+3. Memahami cara mengkombinasikan 2 objek
+B. ALOKASI WAKTU
+Pada bagian ini berisi waktu pelaksanaan praktikum yang akan dilaksanakan: 3 x 50 menit
+C. ALAT YANG DIIBUTUHKANW
+Peralatan yang dibutuhkan untuk praktikum ini adalah sebagai berikut :
+1.
+Perangkat Komputer atau laptop.
+2.
+Blender.
+3.
+Asset
+i. Low-poly-girl.jpg
+4.
+Add-ons
+i. Rigify
+ii. LoopTools
+D. DASAR TEORI
+
+===== PAGE 2 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+Hasil Akhir dari Praktikum yakni membuat animasi menyebrang jalan dengan kondisiL
+1. Karakter menunggu mobil berhenti, Mobil melaju dengna cepat dengan iiringi suara
+background jalan raya
+2. Mobil berhenti dan rambu menyala hijau. karkater Menyebrang jalan.
+E. LANGKAH PRAKTIKUM
+Untuk membuat kembali logo tiktok, lakukan hal-hal berikut:
+1.
+Buat project baru pada blender. Aktifkan Add-ons rigify dan dan LoopTools pada menu:
+Edit > Preferences > Add-ons cari add-ons rigify dan dan LoopTools dengan cara
+mencentangnya.
+2.
+Lakukan langkah-langkah di bawah ini
+3
+1. Kunci viewport ke sumbu Y
+2. Tambahkan gambar referensi low-poly-girl.jpg
+Atur lokasi Y menjadi -5m
+
+===== PAGE 3 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+4
+1. Duplikat gambar dengan menekan Shift+D kemudian atur posisi dan lokasi seperti
+pada gambar
+5
+1. Buat kubus baru dengan menekan Shift+A
+2. tambahkan modifier subdivision pada bagian panel. Atur seperti gambar
+3. Tekan icon panah bawah kemudian klik Apply
+
+===== PAGE 4 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+6
+1. Berpindah ke Sculpt Mode
+2. Nyalakan mode X-ray
+3. Kunci sumbu X
+4. Atur ukuran sesuai dengan keinginan (150 – 250)
+5. Atur strength ke 0.4
+7
+1. Tekan tombol G untuk masuk ke brush Grab, kemudian taik ujung-ujung sudut agar
+menyerupai wajah referensi
+
+===== PAGE 5 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+2. Lakukan Hal yang sama untuk bagian samping
+8
+1. Masuk ke mode Edit, kemudian pilih seleksi faces
+2. Seleksi semua faces bagian atas, kiri, kanan, dan belakang.
+9
+1. Perbesar ukurannya menggunakan tombol S.
+2. Tekan tombol P > Selection.
+
+===== PAGE 6 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+10
+1. Klik Pada rambut yang telah dibuat, masuk ke object mode
+2. Tambahkan modifier Solidify, atur thicknessnya ke 0.1m
+11
+1. Buat Mesh Silinder baru.
+2. Akan muncul konteks menu pada kiri bawha jendela kerja, atur vertecies nya menjadi
+6.
+3. Buat leher dengan mengikuti pola gambar referensi.
+
+===== PAGE 7 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+12
+1. Buat mesh Cube baru, masuk ke edit mode, kemudian bentuk sedemikian rupa
+sehingga berbentuk seperti gambar di atas.
+2. Pindah ke viewport sumbu X, Seleksi face bagian bawah kubus tersebut, kemduian
+tekan E (Extrude) untuk menambahkan bagian bar uke bagian bawah. Ikuti sesuai
+gambar.
+3. Jangan Lupa untuk menyeseuaikan bagian depannya juga
+
+===== PAGE 8 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+13
+1. Berpindah ke edit mode > vertices, klik sudut pada bagian ulu hati dan di atas dada
+2. Kemudian atur sehingga sama saeperti gambar
+14
+1. Kembali ke edit mode > faces, Seleksi 2 face pada tepat di bawah bagian pundak.
+2. Klik Kanan > LoopTools > Circle
+
+===== PAGE 9 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+15
+1. Atur rotasi, posisi, dan scale bagian pundah yang telah di LoopTools agar menjadi rapi
+seperti gambar.
+16
+1. Menggunakan Extrude (E) Tarik sehingga sama seperti gambar di atas
+
+===== PAGE 10 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+2. Kemudian menggunakan E kembali, buat bagian lengan seperti gambar.
+17
+1. Masih di edit mode di bagian badan, buat cube baru kemudian atur agar berbentuk
+sebuah persegi Panjang pipih seperti gambar
+2. Ubah ukuran telapak tangan menggunakan S.
+3. Tarik menggunakan extrude (E)
+4. Untuk Bagian jempol, Tarik menggunakan Extrude lalu putar pada sumbu Z.
+18
+1. Seleksi bagian face di pergelangan tangan dan bagian telapak tangan
+2. Klik Kanan > Bridge faces.
+
+===== PAGE 11 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+19
+1. Nyalakan Sementara mode Wireframe
+2. Seleksi semua vertices bagian kiri, lalu hapus dengan cara: tekan X > Vertices.
+20
+1. Masuk ke edit mode > edges, lalu kunci viewport ke sumbu Y, tekan salah satu rusuk
+pada tubuh di bagian kanan (dari POV layar kalian), lalu lakukan Loop Cut dengan
+menekan CTRL+R, dan arahkan sesuai gambar
+2. Kunci Viewport ke sumbu Y, lakukan hal yang sama sesuai langkah 1.
+
+===== PAGE 12 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+21
+1. Seleksi Semua faces yang berbentuk L pada bagian bawah pinggul, Kemudian
+Extrude ke bawah.
+2. Atur Sesuai Gambar..
+22
+1. Seleksi Semua Faces pada bagian selangkangan
+2. Tekan E lalu Tarik kebawah, etelah itu tekan S > Z > 0 (nol).
+3. Gunakan fitur extrude sehingga membentuk paha dan bagian betis sesuai pada
+gambar di atas.
+
+===== PAGE 13 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+23
+1. Untuk Membuat kaki Extrude semua faces bagian bawah pada kaki, kemudian Tarik
+ke bawah.
+2. Extrude ke depan sehingga berbentuk seperti gambar di atas.
+24
+1. Masuk ke object mode, tambahkan modifier mirror , klik x pada bagian Axis
+
+===== PAGE 14 =====
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI
+BISNIS DIGITAL
+Praktikum
+:
+Visualisasi dan Naimasi
+Modul I
+:
+Membuat Human Model
+Tanggal Update
+:
+16 November 2026
+Revisi 01
+25
+2. Masuk ke edit mode > edges, lalu kunci viewport ke sumbu Y, tekan salah satu rusuk
+pada tubuh di bagian kanan (dari POV layar kalian), lalu lakukan Loop Cut dengan
+menekan CTRL+R, dan arahkan sesuai gambar
+3. Kunci Viewport ke sumbu Y, lakukan hal yang sama sesuai langkah 1.

@@ -1,0 +1,453 @@
+
+===== PAGE 1 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+A. TUJUAN 
+Setelah mengikuti praktikum ini, mahasiswa diharapkan dapat: 
+1. Membuat Objek Dasar 
+2. Memahami cara mewarnai sebuah objek 
+3. Memahami cara mengkombinasikan 2 atau lebih objek 
+ 
+B. ALOKASI WAKTU 
+Pada bagian ini berisi waktu pelaksanaan praktikum yang akan dilaksanakan: 3 x 50 menit  
+ 
+C. ALAT YANG DIIBUTUHKANW 
+Peralatan yang dibutuhkan untuk praktikum ini adalah sebagai berikut : 
+1. Perangkat Komputer atau laptop. 
+2. Blender. 
+3. Asset 
+ 
+D. DASAR TEORI 
+ 
+Hasil Akhir dari Praktikum yakni membuat animasi menyebrang jalan dengan kondisiL 
+1. Karakter menunggu mobil berhenti, Mobil melaju dengna cepat dengan iiringi suara 
+background jalan raya 
+2. Mobil berhenti dan rambu menyala hijau. karkater Menyebrang jalan. 
+
+===== PAGE 2 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+ 
+E. LANGKAH PRAKTIKUM 
+Pada modul ini, akan dibuat 3 model yakni Mobil, pohon dan lampu penyebrangan. 
+Pastikan anda masih dalam projek yang sama seperti pada modul 1: 
+1. Membuat Mobil 
+1 
+ 
+1. Klik kanan pada scene collection > new collection 
+2. Ubah Namanya menjadi Asset 
+2 
+ 
+
+===== PAGE 3 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+Buat balok menggunakan mesh cube seperti gambar di atas. 
+3 
+ 
+1. Masuk ke Edit Mode, pilih seleksi/mode edges.  
+2. Klik bagian Panjang rusuk pada kubus, Tekan ctrl+R (loop cut) > scroll 
+mouse ke atas > klik kiri 2 kali > tekan S (scale) > tekan X > atur 
+ukuran jaraknya menjadi lebih besar.  
+3.  (jangan lepas seleksi dulu) klik G (grab) > X > ubah posisi ke agak 
+belakang 
+4 
+ 
+1. Masuk ke seleksi faces. 
+
+===== PAGE 4 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+2. Klik bagian sisi seperti pada gambar 2. 
+3. Tekan E (extrude) > angkat sisi seperti pada gambar 3. 
+5 
+ 
+1. Klik pada sisi yang sudah anda angkat. 
+2. Tekan S > X > atur ukurannya sehingga berbentuk trapezium. 
+6 
+ 
+1. Seleksi pada sisi jendela kanan mobil. 
+2. Tekan Ctrl+R > scroll mouse ke atas (sampai menjadi 2 garis) > klik 
+kiri 2 kali. 
+3. (jangan lepas seleksi) tekan S > X > kecilkan jarak antara 2 garis 
+
+===== PAGE 5 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+7 
+ 
+1. Seleksi 2 sisi jendela pada mobil bagian kiri. 
+2. Klik I (Inset) > kecilkan ukuran jendela. 
+3. Klik S > Z > atur ukuran jendela agar proposional.  
+8 
+ 
+1. Klik 2 sisi yang sudah anda kecilkan. 
+2. Tekan G > Y > atur posisi Sisi agar sedikit masuk kedalam. LAKUKAN 
+HAL YANG SAMA UNTUK JENDELA BAGIAN KANAN. 
+ 
+
+===== PAGE 6 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+9 
+ 
+1. Klik sisi jendela depan. 
+2. Tekan I > atur ukuran agar proposional. 
+3. Tekan G > X > Masukkan sisi ke bagian dalam. LAKUKAN JUGA 
+UNTUK JENDELA BELAKANG. 
+10 
+ 
+1. Langkah ini untuk membuat lampu depan. Masuk ke object mode, Buat 
+cube seperti apda gambar 1. 
+2. Masuk ke edit mode. Gunakan Loop Cut (ctrl+R) untuk memisahkan 
+balok menjadi 2 bagian, dan atur posisinya sesuai gambar 2. 
+
+===== PAGE 7 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+11 
+ 
+1. Masuk ke object mode dan klik balok yang sudah anda buat. 
+2. Klik panel material. 
+3. Tekan tombol new > kemudian ubah warnanya ke warna kuning. 
+12 
+ 
+1. Masuk ke edit mode. Tekan Tombol tambah > tekan new 
+2. Seleksi semua sisi pada bagian kiri balok. 
+3. Klik assign > atur warnanya menjadi putih. 
+
+===== PAGE 8 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+13 
+ 
+Duplikat dan atur posisinya seperti pada gambar di atas. 
+14 
+ 
+Masuk ke object mode, ubah warna badan mobil seperti pada langkah 11. 
+
+===== PAGE 9 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+15 
+ 
+1. Langkah ini digunakan untuk mewarnai jendela mobil. Masuk ke edit 
+mode. Buka panel Material. Klik tombol +, klik new. 
+2. Ubah warna material menjadi warna hitam, dan atur roughness nya 
+menjadi 0.2. 
+3. Seleksi semua jendela mobil, kemudian klik material yang berwarna hitam 
+lalu klik assign.  
+16 
+ 
+1. Langkah ini untuk membuat roda mobil. Masuk ke object mode. Buat 
+cylinder dengan jumlah verticies 12. 
+2. Klik panel modifier > cari modifier Mirror > klik Axis X. 
+
+===== PAGE 10 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+3. pilih eyedropper (dilingkari pada gambar 3) kemudian klik kiri pada 
+badan mobil. 
+17 
+ 
+Duplikat roda yang sudah anda buat, dan atur nama kedua roda menjadi “Lubang roda 
+depan” dan “roda depan”. Sembunyikan “roda depan”. 
+18 
+ 
+1. Klik badan mobil. 
+2. Tambahkan modifier Boolean, lalu klik eyedropper yang mengarah ke 
+objek “lubang roda depan”. 
+3. Klik panah bawah pada modifier Boolean > Pilih Apply. 
+
+===== PAGE 11 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+19 
+ 
+1. Tampilkan kembali objek “roda depan”. 
+2. Atur ukuran dan warna roda menjadi warna hitam. 
+20 
+ 
+1. Duplikat “roda depan” ke bagian belakang. 
+2. Kemudian klik modifier > klik panah bawah seperti pada gambar 2 > 
+pilih Apply. 
+
+===== PAGE 12 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+21 
+ 
+Masuk ke object mode, seleksi semua object dengan menekan A > tekan Ctrl+J (Join). 
+Lalu pada scene recollection ubah Namanya menjadi “mobil”. (disarankan untuk 
+menduplikat semua object sebelum join) 
+22 
+ 
+1. Menggunakan Shift + D , duplikat “mobil” 
+2. Klik panel Material >  klik material yang berwarna Merah >klik angka 
+yang muncul pada nama material tersebut. 
+3. Ubah warnanya menjadi warna lain. BUAT 4 MOBIL DENGAN 
+WARNA BERBEDA. 
+ 
+
+===== PAGE 13 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+2. Membuat Pohon 
+1 
+ 
+Buat batang pohon dengan menggunakan cylinder dengan 8 Vertex 
+2 
+ 
+1. Klik sisi bagian atas > Tarik k eke atas sisi tersebut 
+2. Kecilkan ukurannya dengna menggunakan S. 
+
+===== PAGE 14 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+3 
+ 
+1. Tekan Shift+A > Ico Sphere untuk membuat bagian daunnya 
+2. Gunakan scupt mode untuk mengatur daun agar berbentuk abstrak.  
+4 
+ 
+Warnai batang dan daun seperti gambar diatas. 
+ 
+3. Membuat lampu Penyebrangan 
+
+===== PAGE 15 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+1 
+ 
+1. Buat Plane. 
+2. Masuk ke Edit Mode. Tekan E > Tarik ke atas > S > Atur ukurannya. 
+3. Tekan E untuk membuat persegi di bagian dalam..  
+2 
+ 
+1. Klik sisi pada langkah 1 > Tarik ke atas sampai ketinggian 1.5 manusia. 
+
+===== PAGE 16 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+3 
+ 
+1. Tekan E > S > Atur Ukuran seperti pada gambar 1. 
+2. Tekan S > Y > Atur Ukuran Seperti Gambar 2. 
+3. Tekan E untuk menarik sisi ke atas. 
+4 
+ 
+1. Klik sisi depan > Tekan I > atur ukuran sesuai gambar 1. 
+2. Tekan E > Y > Posisikan agak masuk ke dalam.  
+
+===== PAGE 17 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM STUDI 
+BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul II 
+: 
+Membuat Asset 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 01 
+ 
+5 
+ 
+Atur Warnanya seperti gambar di atas.  
+ 
+ 

@@ -13,13 +13,21 @@ scene.render.engine = "BLENDER_EEVEE"
 scene.render.resolution_x = 800
 scene.render.resolution_y = 800
 scene.render.resolution_percentage = 100
+scene.render.image_settings.media_type = "IMAGE"
+scene.render.image_settings.file_format = "PNG"
+scene.render.image_settings.color_mode = "RGB"
+
+for coll in ("Aset", "Environment"):
+    coll_obj = bpy.data.collections.get(coll)
+    if coll_obj:
+        coll_obj.hide_render = True
 
 cam_data = bpy.data.cameras.new("FaceCam")
 cam_data.type = "ORTHO"
 cam_data.ortho_scale = 0.44
 cam = bpy.data.objects.new("FaceCam", cam_data)
 scene.collection.objects.link(cam)
-cam.location = (0.0, -1.2, 1.555)
+cam.location = (0.0, 4.0, 1.665)
 cam.rotation_euler = (math.radians(90.0), 0.0, 0.0)
 scene.camera = cam
 

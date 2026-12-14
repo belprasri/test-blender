@@ -1,0 +1,357 @@
+
+===== PAGE 1 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+32 
+ 
+Modul III: Membuat Enviroment 
+A. TUJUAN 
+Setelah mengikuti praktikum ini, mahasiswa diharapkan dapat: 
+1. 
+Membuat Gedung dengan menggunakan teknik manipulasi blender 
+2. Membuat sidewalk dan zebra-cross. 
+ 
+B. ALOKASI WAKTU 
+Pada bagian ini berisi waktu pelaksanaan praktikum yang akan dilaksanakan: 3 x 50 
+menit  
+ 
+C. ALAT YANG DIIBUTUHKANW 
+Peralatan yang dibutuhkan untuk praktikum ini adalah sebagai berikut : 
+1. Perangkat Komputer atau laptop. 
+2. Blender. 
+3. Asset: crossing2.jpg 
+ 
+D. DASAR TEORI 
+ Extrude 
+Extrude dalam pemodelan 3D Blender adalah teknik menduplikasi sekaligus menarik 
+elemen geometri seperti titik (vertices), garis (edges), atau bidang permukaan (faces) ke arah 
+tertentu untuk menciptakan volume dan ketebalan baru dari objek dasar. Saat proses extrude 
+dilakukan (umumnya menggunakan pintasan tombol E), Blender secara otomatis 
+menghubungkan elemen baru dengan elemen asalnya menggunakan sisi-sisi tambahan 
+sehingga bentuk model dapat berkembang secara berkesinambungan, misalnya saat 
+membentuk lengan dari badan karakter atau meninggikan dinding dari sebuah bidang datar. 
+ Inset 
+Inset adalah operasi pemodelan untuk membuat bidang permukaan (face) baru yang lebih 
+kecil di bagian dalam batas keliling permukaan yang dipilih dengan jarak tepi (margin) yang 
+seragam. Teknik ini (diakses melalui tombol I) menghasilkan cincin poligon baru di sekeliling 
+permukaan dalam sehingga sangat berguna untuk menjaga kerapian topologi, membuat bingkai 
+
+===== PAGE 2 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+33 
+ 
+jendela, menambahkan lekukan panel, maupun menyiapkan area permukaan dalam sebelum 
+dilakukan proses extrude ke arah dalam atau luar. 
+ Material 
+Material adalah pengaturan properti visual pada permukaan objek 3D yang menentukan 
+bagaimana cahaya berinteraksi, dipantulkan, atau diserap oleh objek tersebut saat dirender. 
+Melalui sistem shader (seperti Principled BSDF), material mengatur karakteristik fisik 
+permukaan seperti warna dasar (Base Color), tingkat kekasaran (Roughness), sifat kelogaman 
+(Metallic), transparansi (Transmission), serta dapat dipadukan dengan tekstur gambar (image 
+texture) maupun tekstur prosedural untuk memberikan tampilan akhir yang menyerupai bahan 
+dunia nyata seperti kayu, kulit, kain, atau logam. 
+ 
+E. LANGKAH PRAKTIKUM 
+Pada modul ini, akan dibuat 3 model yakni Gedung dan zebra cross. Pastikan anda 
+masih dalam projek yang sama seperti pada modul 1: 
+1. Membuat Gedung dan zebra cross 
+1 
+ 
+3. Masuk ke Object Mode. Buat kubus baru: Shiff+A > Mesh > Cube.  
+4. Atur ukurannya sesuai pada gambar no 2 pada panel object 
+properties. 
+
+===== PAGE 3 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+34 
+ 
+2 
+ 
+1. Masuk ke Edit Mode > selection: faces. Klik sisi paling atas > E > 0.3 > Enter. 
+3 
+ 
+1. Klik sisi paling atas > E > 6 > Enter.  
+4 
+ 
+1. Klik sisi yang dilingkari pada no 1 > Shift+G > perimeter.  
+2. Klik kanan > Extrude Faces Along Normals. 
+
+===== PAGE 4 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+35 
+ 
+5 
+ 
+1. Klik bagian sisi seperti pada gambar di atas > E > 0.3 > Enter.  
+6 
+ 
+1. Selanjutnya kita akan memberikan warna ke draft Gedung. Klik panel Material > 
+Klik New .  
+2. Ubah warnanya menjadi kuning. 
+
+===== PAGE 5 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+36 
+ 
+7 
+ 
+1. Selanjutnya kita akan memberikan warna ke lis dinding. Klik + > New.  
+2. Ubah warnanya menjadi putih. 
+8 
+ 
+1. Seleksi sisi yang dilingkari pada no 1 > Shift + G > Perimeter.  
+2. Pilih Material yang berwarna putih > Klik Assign. 
+9 
+ 
+
+===== PAGE 6 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+37 
+ 
+1. Buat pintu dengan cara: Masuk ke Object Mode. Buat kubus baru: Shiff+A > 
+Mesh > Cube.  
+2. Atur ukurannya sesuai pada gambar no 2 pada panel object properties. 
+10 
+ 
+1. (lakukan secara berantai) Masuk ke Edit Mode Selection Faces > Klik Sisi 
+Depan Kubus > I > 0.1 > Enter > G > Z > -0.09 > Enter > E > -0.1 > Enter. 
+11 
+ 
+1. Kemudian ubah warna utama pintu. Klik Material > New.  
+2. Ubah ke warna putih. 
+
+===== PAGE 7 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+38 
+ 
+12 
+ 
+1. Selanjutnya beri warna depan pintu. Klik + > New.  
+2. Ubah warnanya ke warna coklat. 
+13 
+ 
+1. Klik sisi depan pintu.  
+2. Klik material warna coklat > klik assign. 
+
+===== PAGE 8 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+39 
+ 
+14 
+ 
+1. Masuk ke Object Mode. posisikan pintu seperti gambar di atas. 
+15 
+ 
+1. Masuk ke Object Mode. Buat jendela dengan cara: Buat kubus baru: Shiff+A > 
+Mesh > Cube.  
+2. Atur ukurannya sesuai pada gambar no 2 pada panel object properties. 
+
+===== PAGE 9 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+40 
+ 
+16 
+ 
+1. (lakukan secara berantai) Masuk ke Edit Mode Selection Faces > Klik Sisi 
+Depan Kubus > I > 0.1 > Enter > E > -0.1 > Enter. 
+17 
+ 
+1. Beri warna utama pada jendela: Klik material > New.  
+2. Ubah warna menjadi putih. 
+
+===== PAGE 10 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+41 
+ 
+18 
+ 
+1. Warnai bagian kaca jendela: klik + > New. 
+2. Ubah warnanya menjadi warna hitam dengan roughness 0.2. 
+19 
+ 
+1. Klik sisi depan kaca.  
+2. Klik Material warna hitam 
+3. Klik Assign. 
+
+===== PAGE 11 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+42 
+ 
+20 
+ 
+1. Posisikan semua jendelanya seperti pada gambar di atas. Kemudian Seleksi 
+semua object kecuali kamera ,light, dan objek lain > Ctrl+J.  
+21 
+ 
+1. Duplikat Gedung dengan Shift+D 
+22 
+ 
+
+===== PAGE 12 =====
+ 
+SEKOLAH TINGGI TEKNOLOGI BONTANG PROGRAM 
+STUDI BISNIS DIGITAL 
+Praktikum 
+: 
+Visualisasi dan Animasi 
+Modul III 
+: 
+Membuat Enviroment 
+Tanggal Update 
+: 
+16 November 2026 
+Revisi 00 
+ 
+43 
+ 
+1. Ubah warna Gedung kedua: klik Material warna kuning.  
+2. Klik angka yang dilingkari seperti gambar no 2. 
+3. Ubah warnanya ke warna biru.  
+4. BUAT 5 GEDUNG DENGAN WARNA YANG BERBEDA. 
+23 
+ 
+1. Untuk menambahkan zebra cross dan trotoar: Buat kubus baru: Shiff+A > Mesh > 
+Cube.  
+2. Atur ukurannya sesuai pada gambar no 2 pada panel object properties. 

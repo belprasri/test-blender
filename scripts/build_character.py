@@ -221,17 +221,17 @@ bpy.data.orphans_purge(do_local_ids=True, do_linked_ids=True, do_recursive=True)
 # ---------------------------------------------------------------------------
 M_SKIN = make_mat("Kulit", "#C99672", 0.85, spec=0.20)
 M_SKIN_DARK = make_mat("Kulit Gelap", "#B07E5C", 0.85, spec=0.20)
-M_HAIR = make_mat("Rambut", "#5C3C2A", 0.78, spec=0.25)
-M_HAIR_DARK = make_mat("Rambut Gelap", "#402A1C", 0.82, spec=0.20)
+M_HAIR = make_mat("Rambut", "#523424", 0.78, spec=0.25)
+M_HAIR_DARK = make_mat("Rambut Gelap", "#3A2518", 0.82, spec=0.20)
 M_SHIRT = make_mat("Kaos Merah", "#96362E", 0.88, spec=0.18)
-M_SHIRT_DARK = make_mat("Kaos Gelap", "#7E2B25", 0.88, spec=0.18)
+M_SHIRT_DARK = make_mat("Kaos Gelap", "#8A3129", 0.88, spec=0.18)
 M_JEANS = make_mat("Jeans", "#2A3148", 0.90, spec=0.18)
 M_JEANS_DARK = make_mat("Jeans Gelap", "#252B40", 0.90, spec=0.18)
 M_WHITE = make_mat("Sepatu Putih", "#CFCFD1", 0.70, spec=0.25)
 M_BLACK = make_mat("Sepatu Hitam", "#1C1C1E", 0.70, spec=0.25)
 M_LACE = make_mat("Sepatu Laces", "#BEBEC0", 0.75, spec=0.25)
 M_EYE = make_mat("Mata", "#332015", 0.92, spec=0.08)
-M_MOUTH = make_mat("Mulut", "#8A5A4C", 0.85, spec=0.10)
+M_MOUTH = make_mat("Mulut", "#7B4A40", 0.85, spec=0.10)
 M_BROW = make_mat("Alis", "#4A2F1E", 0.88, spec=0.08)
 
 
@@ -243,8 +243,8 @@ HEAD_RINGS = [
     (1.375, 0.032, 0.044, -0.004),
     (1.393, 0.058, 0.072, -0.004),
     (1.420, 0.090, 0.104, -0.003),
-    (1.455, 0.118, 0.126, 0.000),
-    (1.495, 0.140, 0.140, 0.003),
+    (1.455, 0.114, 0.123, 0.000),
+    (1.495, 0.138, 0.138, 0.003),
     (1.535, 0.146, 0.144, 0.005),
     (1.575, 0.144, 0.141, 0.008),
     (1.615, 0.134, 0.132, 0.010),
@@ -280,7 +280,7 @@ tag_part(head, "head")
 
 neck = tube_from_rings(
     "Leher",
-    [ring_pts(z, r, r, n=8, exp=2.2) for z, r in [(1.250, 0.056), (1.300, 0.050), (1.360, 0.050), (1.410, 0.053)]],
+    [ring_pts(z, r, r, n=8, exp=2.2) for z, r in [(1.250, 0.054), (1.300, 0.048), (1.360, 0.048), (1.410, 0.051)]],
     M_SKIN,
 )
 tag_part(neck, "neck")
@@ -400,10 +400,10 @@ for side, tag in ((1, "L"), (-1, "R")):
 
     brow = add_box(
         f"Alis_{tag}",
-        (side * 0.061, face_front_y(side * 0.061, 1.570) - 0.001, 1.570),
-        (0.048, 0.010, 0.011),
+        (side * 0.061, face_front_y(side * 0.061, 1.578) - 0.001, 1.578),
+        (0.044, 0.010, 0.0095),
         M_BROW,
-        rot=(0.0, -side * 0.05, 0.0),
+        rot=(0.0, -side * 0.06, 0.0),
     )
     tag_part(brow, "face")
 
@@ -415,8 +415,8 @@ nose = new_obj(
         (0.012, face_front_y(0.012, 1.535) + 0.001, 1.535),
         (-0.015, face_front_y(-0.015, 1.500) + 0.001, 1.500),
         (0.015, face_front_y(0.015, 1.500) + 0.001, 1.500),
-        (0.0, face_front_y(0.0, 1.533) - 0.002, 1.533),
-        (0.0, face_front_y(0.0, 1.502) - 0.005, 1.502),
+        (0.0, face_front_y(0.0, 1.533) - 0.003, 1.533),
+        (0.0, face_front_y(0.0, 1.502) - 0.0075, 1.502),
     ],
     [(0, 1, 4), (0, 4, 5, 2), (1, 3, 5, 4), (2, 5, 3), (0, 2, 3, 1)],
     M_SKIN,
@@ -424,8 +424,8 @@ nose = new_obj(
 tag_part(nose, "face")
 
 # mouth: thin, slightly smiling line
-M_XS = [-0.025, -0.015, 0.0, 0.015, 0.025]
-M_ZS = [1.451, 1.449, 1.448, 1.449, 1.451]
+M_XS = [-0.023, -0.013, 0.0, 0.013, 0.023]
+M_ZS = [1.452, 1.4495, 1.4475, 1.4495, 1.452]
 m_verts = []
 for x, z in zip(M_XS, M_ZS):
     yf = face_front_y(x, z) - 0.004
@@ -489,7 +489,7 @@ for side in (1, -1):
 
 collar = tube_from_rings(
     "Kerah",
-    [ring_pts(z, rx, ry, n=12, exp=2.6) for z, rx, ry in [(1.278, 0.098, 0.082), (1.300, 0.090, 0.075)]],
+    [ring_pts(z, rx, ry, n=12, exp=2.6) for z, rx, ry in [(1.284, 0.096, 0.080), (1.301, 0.089, 0.074)]],
     M_SHIRT_DARK,
     cap_start=False,
     cap_end=False,
@@ -501,7 +501,7 @@ tag_part(collar, "torso")
 # arms, sleeves, hands
 # ---------------------------------------------------------------------------
 ARM_ANGLE = math.radians(48.0)
-S = Vector((0.170, 0.0, 1.245))
+S = Vector((0.170, 0.0, 1.240))
 D = Vector((math.cos(ARM_ANGLE), 0.0, -math.sin(ARM_ANGLE)))
 U = Vector((0.0, 1.0, 0.0))
 V = D.cross(U).normalized()
@@ -524,13 +524,14 @@ for side in (1, -1):
     sleeve = tube_from_rings(
         f"Lengan_Baju_{suffix}",
         [
-            arm_ring(side, -0.020, 0.042, 0.042),
-            arm_ring(side, 0.020, 0.062, 0.062),
-            arm_ring(side, 0.090, 0.068, 0.067),
-            arm_ring(side, 0.160, 0.064, 0.063),
-            arm_ring(side, 0.180, 0.066, 0.065),
+            arm_ring(side, 0.000, 0.034, 0.050),
+            arm_ring(side, 0.035, 0.052, 0.058),
+            arm_ring(side, 0.090, 0.062, 0.064),
+            arm_ring(side, 0.160, 0.060, 0.061),
+            arm_ring(side, 0.180, 0.062, 0.063),
         ],
         M_SHIRT,
+        cap_start=False,
     )
     tag_part(sleeve, f"sleeve.{suffix}")
 
@@ -670,8 +671,8 @@ SHOE_SECTIONS = [
     (-0.038, 0.062, 0.022, 0.102),
     (-0.078, 0.061, 0.022, 0.089),
     (-0.118, 0.057, 0.022, 0.082),
-    (-0.158, 0.048, 0.022, 0.074),
-    (-0.184, 0.032, 0.022, 0.066),
+    (-0.158, 0.050, 0.022, 0.076),
+    (-0.184, 0.036, 0.022, 0.070),
 ]
 
 
