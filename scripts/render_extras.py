@@ -4,7 +4,7 @@ import math
 import os
 
 import bpy
-from mathutils import Vector
+from mathutils import Quaternion, Vector
 
 OUT = r"C:\blender-test\renders"
 os.makedirs(OUT, exist_ok=True)
@@ -88,14 +88,24 @@ bpy.ops.render.render(write_still=True)
 print("ASET STUDIO OK")
 
 # ---------------------------------------------------------------------------
-# character turnaround in rest (T) pose
+# character turnaround in T-pose
 # ---------------------------------------------------------------------------
 bpy.data.collections["Aset"].hide_render = True
 bpy.data.collections["Karakter"].hide_render = False
 floor.hide_render = True
 
 rig = bpy.data.objects["Rig_Karakter"]
-rig.data.pose_position = "REST"
+rig.data.pose_position = "POSE"
+scene.frame_set(1)
+rig.animation_data_clear()
+
+ARM_REST = math.radians(48.0)
+for side, angle in (("L", -ARM_REST), ("R", ARM_REST)):
+    pb = rig.pose.bones[f"upper_arm.{side}"]
+    rest_q = rig.data.bones[f"upper_arm.{side}"].matrix_local.to_quaternion()
+    q_world = Quaternion((0.0, 1.0, 0.0), angle)
+    pb.rotation_quaternion = rest_q.inverted() @ q_world @ rest_q
+bpy.context.view_layer.update()
 
 cam_data = bpy.data.cameras.new("Kamera_Turnaround")
 cam_data.type = "ORTHO"
