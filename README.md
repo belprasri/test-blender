@@ -1,4 +1,4 @@
-# Praktikum Visualisasi dan Animasi
+   Praktikum Visualisasi dan Animasi
 # Proyek Penyeberangan Kota Low-Poly
 
 Proyek ini adalah rangkaian praktikum Visualisasi dan Animasi yang membangun sebuah adegan penyeberangan jalan secara bertahap. Pengerjaan dibagi ke dalam tiga modul utama sebelum akhirnya digabungkan menjadi satu adegan utuh untuk menghasilkan video animasi berdurasi 16 detik. Gaya visual yang diusung adalah low-poly dengan tampilan bersih dan sederhana.
